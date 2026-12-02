@@ -1,0 +1,7 @@
+.venv/
+.private/
+reports/
+__pycache__/
+.DS_Store
+**/package/
+tools/native_qa.py

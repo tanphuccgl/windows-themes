@@ -1,0 +1,252 @@
+[
+  {
+    "name": "Saigon Rainlight",
+    "slug": "saigon-rainlight",
+    "accent": "#72d8c5",
+    "palette": [
+      "#061b23",
+      "#0b313b",
+      "#176072",
+      "#72d8c5",
+      "#f2c98b"
+    ],
+    "description": "Teal night city studies with monsoon rain, luminous windows and wet reflections.",
+    "wallpapers": [
+      "saigon-rainlight/wallpapers/saigon-rainlight-01.jpg",
+      "saigon-rainlight/wallpapers/saigon-rainlight-02.jpg",
+      "saigon-rainlight/wallpapers/saigon-rainlight-03.jpg",
+      "saigon-rainlight/wallpapers/saigon-rainlight-04.jpg"
+    ],
+    "preview": "saigon-rainlight/previews/saigon-rainlight-contact-sheet.jpg",
+    "dimensions": {
+      "width": 3840,
+      "height": 2160
+    },
+    "files": [
+      {
+        "path": "saigon-rainlight/wallpapers/saigon-rainlight-01.jpg",
+        "sha256": "77b9575ea85b8e298d2be03e507ae038f23e3ea5a2853fad809bcaf267f297c4",
+        "bytes": 1269835
+      },
+      {
+        "path": "saigon-rainlight/wallpapers/saigon-rainlight-02.jpg",
+        "sha256": "9fa51dc5574630b366a09552116ca0dc01d74a59d76cdfa131c39cdffb42dd2b",
+        "bytes": 1242545
+      },
+      {
+        "path": "saigon-rainlight/wallpapers/saigon-rainlight-03.jpg",
+        "sha256": "1426d61c16be6a72092c51f5df55fd115a26db29e9dc46d840644c56e48c6d8d",
+        "bytes": 1232579
+      },
+      {
+        "path": "saigon-rainlight/wallpapers/saigon-rainlight-04.jpg",
+        "sha256": "f88d7629053df54c4e4ed645ae7680a681746bf41826caad0bf9cd90cb115421",
+        "bytes": 1277992
+      }
+    ],
+    "preview_sha256": "9728bf06b64e4f9f0d1f0921db0322b9666c275deff00e8992ad58f47f6c9785",
+    "source": "tools/art.py",
+    "artwork": "Original procedural illustration; no external assets.",
+    "format": "JPEG, 3840x2160, sRGB"
+  },
+  {
+    "name": "Lotus Paper Garden",
+    "slug": "lotus-paper-garden",
+    "accent": "#586e50",
+    "palette": [
+      "#faf5eb",
+      "#e8dfd0",
+      "#b9c3aa",
+      "#586e50",
+      "#ad756d"
+    ],
+    "description": "Ivory paper gardens drawn with sage lotus, seed pod and pond forms.",
+    "wallpapers": [
+      "lotus-paper-garden/wallpapers/lotus-paper-garden-01.jpg",
+      "lotus-paper-garden/wallpapers/lotus-paper-garden-02.jpg",
+      "lotus-paper-garden/wallpapers/lotus-paper-garden-03.jpg",
+      "lotus-paper-garden/wallpapers/lotus-paper-garden-04.jpg"
+    ],
+    "preview": "lotus-paper-garden/previews/lotus-paper-garden-contact-sheet.jpg",
+    "dimensions": {
+      "width": 3840,
+      "height": 2160
+    },
+    "files": [
+      {
+        "path": "lotus-paper-garden/wallpapers/lotus-paper-garden-01.jpg",
+        "sha256": "ee6112482cab240e184c7840c9f46f326fc3739c21e434c6bfc1a2257ba7cd34",
+        "bytes": 1778734
+      },
+      {
+        "path": "lotus-paper-garden/wallpapers/lotus-paper-garden-02.jpg",
+        "sha256": "69eb277fab6df2abad07a3ee0a9ab3d7c1ff1571526cf585cf7c1b8d543f1e6c",
+        "bytes": 1743717
+      },
+      {
+        "path": "lotus-paper-garden/wallpapers/lotus-paper-garden-03.jpg",
+        "sha256": "44559e220a6c3c69304b66fba7e8db8810b55dee1e3ae834127311516997fb8f",
+        "bytes": 1747530
+      },
+      {
+        "path": "lotus-paper-garden/wallpapers/lotus-paper-garden-04.jpg",
+        "sha256": "871c84196d63052128601b4c8932743e9924c5844f12a844a697261c0281e356",
+        "bytes": 1770349
+      }
+    ],
+    "preview_sha256": "94befb1084b9a9506c7d1e087128a671017d7c0cd4c497a3e24d373df81768b6",
+    "source": "tools/art.py",
+    "artwork": "Original procedural illustration; no external assets.",
+    "format": "JPEG, 3840x2160, sRGB"
+  },
+  {
+    "name": "Indigo Orbit Lines",
+    "slug": "indigo-orbit-lines",
+    "accent": "#b9b2ff",
+    "palette": [
+      "#10142f",
+      "#191d42",
+      "#34315b",
+      "#756fd1",
+      "#b9b2ff"
+    ],
+    "description": "Deep indigo orbital studies with restrained starlight and lavender geometry.",
+    "wallpapers": [
+      "indigo-orbit-lines/wallpapers/indigo-orbit-lines-01.jpg",
+      "indigo-orbit-lines/wallpapers/indigo-orbit-lines-02.jpg",
+      "indigo-orbit-lines/wallpapers/indigo-orbit-lines-03.jpg",
+      "indigo-orbit-lines/wallpapers/indigo-orbit-lines-04.jpg"
+    ],
+    "preview": "indigo-orbit-lines/previews/indigo-orbit-lines-contact-sheet.jpg",
+    "dimensions": {
+      "width": 3840,
+      "height": 2160
+    },
+    "files": [
+      {
+        "path": "indigo-orbit-lines/wallpapers/indigo-orbit-lines-01.jpg",
+        "sha256": "3445f05e763bb62c718904467059c57d80695a9ad17de34254cd9b2103feb5d9",
+        "bytes": 1000896
+      },
+      {
+        "path": "indigo-orbit-lines/wallpapers/indigo-orbit-lines-02.jpg",
+        "sha256": "183da8ca87030002320a4a77be1fbec796709f067b9e56188e739972f4971b1c",
+        "bytes": 1045607
+      },
+      {
+        "path": "indigo-orbit-lines/wallpapers/indigo-orbit-lines-03.jpg",
+        "sha256": "7afea73c870d48625edb8fd98e4779786de464310fefd3f9092dd4b734e26fbf",
+        "bytes": 1046741
+      },
+      {
+        "path": "indigo-orbit-lines/wallpapers/indigo-orbit-lines-04.jpg",
+        "sha256": "e116a4dc7b725c790769ca85a3b4b1516ae613036a189c6fcad6c2951abc12d2",
+        "bytes": 1017056
+      }
+    ],
+    "preview_sha256": "bfce1b4ca2de4e88a67433db0ac2c218ce75e71df87ddeba99aee126235fb74a",
+    "source": "tools/art.py",
+    "artwork": "Original procedural illustration; no external assets.",
+    "format": "JPEG, 3840x2160, sRGB"
+  },
+  {
+    "name": "Terracotta Horizon",
+    "slug": "terracotta-horizon",
+    "accent": "#944e38",
+    "palette": [
+      "#faefe1",
+      "#e3c3a4",
+      "#d69670",
+      "#944e38",
+      "#55322b"
+    ],
+    "description": "Warm horizon studies made from sun-washed dunes, mesas and clay strata.",
+    "wallpapers": [
+      "terracotta-horizon/wallpapers/terracotta-horizon-01.jpg",
+      "terracotta-horizon/wallpapers/terracotta-horizon-02.jpg",
+      "terracotta-horizon/wallpapers/terracotta-horizon-03.jpg",
+      "terracotta-horizon/wallpapers/terracotta-horizon-04.jpg"
+    ],
+    "preview": "terracotta-horizon/previews/terracotta-horizon-contact-sheet.jpg",
+    "dimensions": {
+      "width": 3840,
+      "height": 2160
+    },
+    "files": [
+      {
+        "path": "terracotta-horizon/wallpapers/terracotta-horizon-01.jpg",
+        "sha256": "4a5f7ac99686a3995c2138e5301b8e206a6cd10d98467da6fff8bccea49c73b7",
+        "bytes": 906299
+      },
+      {
+        "path": "terracotta-horizon/wallpapers/terracotta-horizon-02.jpg",
+        "sha256": "d395c2ae5b6a59d739f1df6ca990144d83ea74b6fd17f837a6ff87517855e717",
+        "bytes": 881881
+      },
+      {
+        "path": "terracotta-horizon/wallpapers/terracotta-horizon-03.jpg",
+        "sha256": "1da27a77526ed9886ff55dd2b57aed5607cbbb02a37fb693d8d28c846e281ea5",
+        "bytes": 961636
+      },
+      {
+        "path": "terracotta-horizon/wallpapers/terracotta-horizon-04.jpg",
+        "sha256": "a7c569a6297f48f3b5275d93906bc9b985136b6e68b5478900268d6b02541a3e",
+        "bytes": 973452
+      }
+    ],
+    "preview_sha256": "97e355b2f8c27de807b96bc354c7a6f9bfbda4471a8c4e2c1a0a395db4b44e75",
+    "source": "tools/art.py",
+    "artwork": "Original procedural illustration; no external assets.",
+    "format": "JPEG, 3840x2160, sRGB"
+  },
+  {
+    "name": "Jade Bamboo Mist",
+    "slug": "jade-bamboo-mist",
+    "accent": "#b5d99c",
+    "palette": [
+      "#0c211e",
+      "#122e29",
+      "#294b3a",
+      "#6d9274",
+      "#b5d99c"
+    ],
+    "description": "Layered jade mountain mist with original bamboo and quiet water scenes.",
+    "wallpapers": [
+      "jade-bamboo-mist/wallpapers/jade-bamboo-mist-01.jpg",
+      "jade-bamboo-mist/wallpapers/jade-bamboo-mist-02.jpg",
+      "jade-bamboo-mist/wallpapers/jade-bamboo-mist-03.jpg",
+      "jade-bamboo-mist/wallpapers/jade-bamboo-mist-04.jpg"
+    ],
+    "preview": "jade-bamboo-mist/previews/jade-bamboo-mist-contact-sheet.jpg",
+    "dimensions": {
+      "width": 3840,
+      "height": 2160
+    },
+    "files": [
+      {
+        "path": "jade-bamboo-mist/wallpapers/jade-bamboo-mist-01.jpg",
+        "sha256": "c0c9d0a09fd45fdb5a55bf05c26c6b4391742ca8953ead0df184875f37bb3293",
+        "bytes": 1121554
+      },
+      {
+        "path": "jade-bamboo-mist/wallpapers/jade-bamboo-mist-02.jpg",
+        "sha256": "567ba83496cc8a097de8bea34bddff865b379fd7e91f006b36b1c77978556f56",
+        "bytes": 1086516
+      },
+      {
+        "path": "jade-bamboo-mist/wallpapers/jade-bamboo-mist-03.jpg",
+        "sha256": "9947b541635157cad3bce0fd6afa0a405ce7f0d0b7e3a29f07a435c8401638c1",
+        "bytes": 1143627
+      },
+      {
+        "path": "jade-bamboo-mist/wallpapers/jade-bamboo-mist-04.jpg",
+        "sha256": "7a040e20df7858baeea0a221ece68351a8816f6ef079e368dffabab7063b5c99",
+        "bytes": 1115592
+      }
+    ],
+    "preview_sha256": "365bc1882a437b83007e88902f30552303c78959825494df0ceb8837bcc5e630",
+    "source": "tools/art.py",
+    "artwork": "Original procedural illustration; no external assets.",
+    "format": "JPEG, 3840x2160, sRGB"
+  }
+]
