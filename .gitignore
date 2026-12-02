@@ -5,3 +5,7 @@ __pycache__/
 .DS_Store
 **/package/
 tools/native_qa.py
+tools/fill-interest.js
+tools/form-browser.py
+
+**/release/*.themepack

@@ -1,252 +1,297 @@
 [
   {
-    "name": "Saigon Rainlight",
-    "slug": "saigon-rainlight",
-    "accent": "#72d8c5",
-    "palette": [
-      "#061b23",
-      "#0b313b",
-      "#176072",
-      "#72d8c5",
-      "#f2c98b"
-    ],
-    "description": "Teal night city studies with monsoon rain, luminous windows and wet reflections.",
+    "name": "Aurora Fjords",
+    "slug": "aurora-fjords",
+    "accent": "#72DCCB",
+    "description": "Cinematic northern landscapes, luminous auroras and still fjords.",
     "wallpapers": [
-      "saigon-rainlight/wallpapers/saigon-rainlight-01.jpg",
-      "saigon-rainlight/wallpapers/saigon-rainlight-02.jpg",
-      "saigon-rainlight/wallpapers/saigon-rainlight-03.jpg",
-      "saigon-rainlight/wallpapers/saigon-rainlight-04.jpg"
+      "aurora-fjords/wallpapers/aurora-fjords-01.png",
+      "aurora-fjords/wallpapers/aurora-fjords-02.png",
+      "aurora-fjords/wallpapers/aurora-fjords-03.png",
+      "aurora-fjords/wallpapers/aurora-fjords-04.png"
     ],
-    "preview": "saigon-rainlight/previews/saigon-rainlight-contact-sheet.jpg",
+    "preview": "aurora-fjords/previews/aurora-fjords-contact-sheet.jpg",
     "dimensions": {
-      "width": 3840,
-      "height": 2160
+      "width": 1672,
+      "height": 941
     },
     "files": [
       {
-        "path": "saigon-rainlight/wallpapers/saigon-rainlight-01.jpg",
-        "sha256": "77b9575ea85b8e298d2be03e507ae038f23e3ea5a2853fad809bcaf267f297c4",
-        "bytes": 1269835
+        "path": "aurora-fjords/wallpapers/aurora-fjords-01.png",
+        "sha256": "8cf0b485c2055bd4c9d9ec38abfdb12e86a4784d5cacec8d0ca130217ff6fc90",
+        "bytes": 2205691,
+        "dimensions": [
+          1672,
+          941
+        ]
       },
       {
-        "path": "saigon-rainlight/wallpapers/saigon-rainlight-02.jpg",
-        "sha256": "9fa51dc5574630b366a09552116ca0dc01d74a59d76cdfa131c39cdffb42dd2b",
-        "bytes": 1242545
+        "path": "aurora-fjords/wallpapers/aurora-fjords-02.png",
+        "sha256": "71b7161841026709b8c32f8e885ee0af18401926970cebd82721694938541a6a",
+        "bytes": 2499428,
+        "dimensions": [
+          1672,
+          941
+        ]
       },
       {
-        "path": "saigon-rainlight/wallpapers/saigon-rainlight-03.jpg",
-        "sha256": "1426d61c16be6a72092c51f5df55fd115a26db29e9dc46d840644c56e48c6d8d",
-        "bytes": 1232579
+        "path": "aurora-fjords/wallpapers/aurora-fjords-03.png",
+        "sha256": "c0533d7f10d28e3fdab2754807ebdd97dcdd91c3152a4b2f4bc7d2e5db44aa23",
+        "bytes": 2369060,
+        "dimensions": [
+          1672,
+          941
+        ]
       },
       {
-        "path": "saigon-rainlight/wallpapers/saigon-rainlight-04.jpg",
-        "sha256": "f88d7629053df54c4e4ed645ae7680a681746bf41826caad0bf9cd90cb115421",
-        "bytes": 1277992
+        "path": "aurora-fjords/wallpapers/aurora-fjords-04.png",
+        "sha256": "395b5b2e9afa283af20571b0b250618b8e7d6053c59848f9d1f340cfc279bdef",
+        "bytes": 2355301,
+        "dimensions": [
+          1672,
+          941
+        ]
       }
     ],
-    "preview_sha256": "9728bf06b64e4f9f0d1f0921db0322b9666c275deff00e8992ad58f47f6c9785",
-    "source": "tools/art.py",
-    "artwork": "Original procedural illustration; no external assets.",
-    "format": "JPEG, 3840x2160, sRGB"
+    "artwork": "AI-generated with built-in imagegen; art direction and selection by Phuc Apps.",
+    "prompt_source": "design-v2.json",
+    "format": "PNG, native output resolution",
+    "version": "2.0.0"
   },
   {
-    "name": "Lotus Paper Garden",
-    "slug": "lotus-paper-garden",
-    "accent": "#586e50",
-    "palette": [
-      "#faf5eb",
-      "#e8dfd0",
-      "#b9c3aa",
-      "#586e50",
-      "#ad756d"
-    ],
-    "description": "Ivory paper gardens drawn with sage lotus, seed pod and pond forms.",
+    "name": "Neon Afterglow",
+    "slug": "neon-afterglow",
+    "accent": "#E678C8",
+    "description": "Cinematic rain-soaked city nights with neon reflections and atmospheric depth.",
     "wallpapers": [
-      "lotus-paper-garden/wallpapers/lotus-paper-garden-01.jpg",
-      "lotus-paper-garden/wallpapers/lotus-paper-garden-02.jpg",
-      "lotus-paper-garden/wallpapers/lotus-paper-garden-03.jpg",
-      "lotus-paper-garden/wallpapers/lotus-paper-garden-04.jpg"
+      "neon-afterglow/wallpapers/neon-afterglow-01.png",
+      "neon-afterglow/wallpapers/neon-afterglow-02.png",
+      "neon-afterglow/wallpapers/neon-afterglow-03.png",
+      "neon-afterglow/wallpapers/neon-afterglow-04.png"
     ],
-    "preview": "lotus-paper-garden/previews/lotus-paper-garden-contact-sheet.jpg",
+    "preview": "neon-afterglow/previews/neon-afterglow-contact-sheet.jpg",
     "dimensions": {
-      "width": 3840,
-      "height": 2160
+      "width": 1672,
+      "height": 941
     },
     "files": [
       {
-        "path": "lotus-paper-garden/wallpapers/lotus-paper-garden-01.jpg",
-        "sha256": "ee6112482cab240e184c7840c9f46f326fc3739c21e434c6bfc1a2257ba7cd34",
-        "bytes": 1778734
+        "path": "neon-afterglow/wallpapers/neon-afterglow-01.png",
+        "sha256": "f5a01057e38256e689293df7967619d96db5bbe5381a67fb603bc70d76a49639",
+        "bytes": 2835987,
+        "dimensions": [
+          1672,
+          941
+        ]
       },
       {
-        "path": "lotus-paper-garden/wallpapers/lotus-paper-garden-02.jpg",
-        "sha256": "69eb277fab6df2abad07a3ee0a9ab3d7c1ff1571526cf585cf7c1b8d543f1e6c",
-        "bytes": 1743717
+        "path": "neon-afterglow/wallpapers/neon-afterglow-02.png",
+        "sha256": "047bf7e8a89a952e01f3a80287ac3c7d5e79458fd76f841e4decd77d5edc1840",
+        "bytes": 2997152,
+        "dimensions": [
+          1672,
+          941
+        ]
       },
       {
-        "path": "lotus-paper-garden/wallpapers/lotus-paper-garden-03.jpg",
-        "sha256": "44559e220a6c3c69304b66fba7e8db8810b55dee1e3ae834127311516997fb8f",
-        "bytes": 1747530
+        "path": "neon-afterglow/wallpapers/neon-afterglow-03.png",
+        "sha256": "b43f20b190aaa2b36659cfee888c6690fb20c382c8f0e6baf6140dc586621ff7",
+        "bytes": 2358794,
+        "dimensions": [
+          1672,
+          941
+        ]
       },
       {
-        "path": "lotus-paper-garden/wallpapers/lotus-paper-garden-04.jpg",
-        "sha256": "871c84196d63052128601b4c8932743e9924c5844f12a844a697261c0281e356",
-        "bytes": 1770349
+        "path": "neon-afterglow/wallpapers/neon-afterglow-04.png",
+        "sha256": "6ab92b84e91ceb44343a94e04196683e3e1478276882b38fff5ebdc300029176",
+        "bytes": 2795336,
+        "dimensions": [
+          1672,
+          941
+        ]
       }
     ],
-    "preview_sha256": "94befb1084b9a9506c7d1e087128a671017d7c0cd4c497a3e24d373df81768b6",
-    "source": "tools/art.py",
-    "artwork": "Original procedural illustration; no external assets.",
-    "format": "JPEG, 3840x2160, sRGB"
+    "artwork": "AI-generated with built-in imagegen; art direction and selection by Phuc Apps.",
+    "prompt_source": "design-v2.json",
+    "format": "PNG, native output resolution",
+    "version": "2.0.0"
   },
   {
-    "name": "Indigo Orbit Lines",
-    "slug": "indigo-orbit-lines",
-    "accent": "#b9b2ff",
-    "palette": [
-      "#10142f",
-      "#191d42",
-      "#34315b",
-      "#756fd1",
-      "#b9b2ff"
-    ],
-    "description": "Deep indigo orbital studies with restrained starlight and lavender geometry.",
+    "name": "Jade Sanctuary",
+    "slug": "jade-sanctuary",
+    "accent": "#57BB9E",
+    "description": "Immersive emerald forests, waterfalls and tranquil fantasy sanctuaries.",
     "wallpapers": [
-      "indigo-orbit-lines/wallpapers/indigo-orbit-lines-01.jpg",
-      "indigo-orbit-lines/wallpapers/indigo-orbit-lines-02.jpg",
-      "indigo-orbit-lines/wallpapers/indigo-orbit-lines-03.jpg",
-      "indigo-orbit-lines/wallpapers/indigo-orbit-lines-04.jpg"
+      "jade-sanctuary/wallpapers/jade-sanctuary-01.png",
+      "jade-sanctuary/wallpapers/jade-sanctuary-02.png",
+      "jade-sanctuary/wallpapers/jade-sanctuary-03.png",
+      "jade-sanctuary/wallpapers/jade-sanctuary-04.png"
     ],
-    "preview": "indigo-orbit-lines/previews/indigo-orbit-lines-contact-sheet.jpg",
+    "preview": "jade-sanctuary/previews/jade-sanctuary-contact-sheet.jpg",
     "dimensions": {
-      "width": 3840,
-      "height": 2160
+      "width": 1672,
+      "height": 941
     },
     "files": [
       {
-        "path": "indigo-orbit-lines/wallpapers/indigo-orbit-lines-01.jpg",
-        "sha256": "3445f05e763bb62c718904467059c57d80695a9ad17de34254cd9b2103feb5d9",
-        "bytes": 1000896
+        "path": "jade-sanctuary/wallpapers/jade-sanctuary-01.png",
+        "sha256": "66389c9fca3e6b5648610081dcf399524be1987d70e98903a27fb2c64e16cfca",
+        "bytes": 2991665,
+        "dimensions": [
+          1672,
+          941
+        ]
       },
       {
-        "path": "indigo-orbit-lines/wallpapers/indigo-orbit-lines-02.jpg",
-        "sha256": "183da8ca87030002320a4a77be1fbec796709f067b9e56188e739972f4971b1c",
-        "bytes": 1045607
+        "path": "jade-sanctuary/wallpapers/jade-sanctuary-02.png",
+        "sha256": "51af70431bc5c3796ec81c88d16d24eecf81ff6a1da01ff17d89cf414ff94756",
+        "bytes": 2628267,
+        "dimensions": [
+          1672,
+          941
+        ]
       },
       {
-        "path": "indigo-orbit-lines/wallpapers/indigo-orbit-lines-03.jpg",
-        "sha256": "7afea73c870d48625edb8fd98e4779786de464310fefd3f9092dd4b734e26fbf",
-        "bytes": 1046741
+        "path": "jade-sanctuary/wallpapers/jade-sanctuary-03.png",
+        "sha256": "a0f256e35cf74ca309d00de9dadc2798a2fbb5b1dab9c7eb8d9001bc39cd82b6",
+        "bytes": 2956662,
+        "dimensions": [
+          1672,
+          941
+        ]
       },
       {
-        "path": "indigo-orbit-lines/wallpapers/indigo-orbit-lines-04.jpg",
-        "sha256": "e116a4dc7b725c790769ca85a3b4b1516ae613036a189c6fcad6c2951abc12d2",
-        "bytes": 1017056
+        "path": "jade-sanctuary/wallpapers/jade-sanctuary-04.png",
+        "sha256": "3ef1d8165963ebadddce802ad126c78b1d31a336632ffafdbd683350e89e8451",
+        "bytes": 2730943,
+        "dimensions": [
+          1672,
+          941
+        ]
       }
     ],
-    "preview_sha256": "bfce1b4ca2de4e88a67433db0ac2c218ce75e71df87ddeba99aee126235fb74a",
-    "source": "tools/art.py",
-    "artwork": "Original procedural illustration; no external assets.",
-    "format": "JPEG, 3840x2160, sRGB"
+    "artwork": "AI-generated with built-in imagegen; art direction and selection by Phuc Apps.",
+    "prompt_source": "design-v2.json",
+    "format": "PNG, native output resolution",
+    "version": "2.0.0"
   },
   {
-    "name": "Terracotta Horizon",
-    "slug": "terracotta-horizon",
-    "accent": "#944e38",
-    "palette": [
-      "#faefe1",
-      "#e3c3a4",
-      "#d69670",
-      "#944e38",
-      "#55322b"
-    ],
-    "description": "Warm horizon studies made from sun-washed dunes, mesas and clay strata.",
+    "name": "Opal Flow",
+    "slug": "opal-flow",
+    "accent": "#9AA5F4",
+    "description": "Sculptural iridescent glass and fluid silk against refined dark backgrounds.",
     "wallpapers": [
-      "terracotta-horizon/wallpapers/terracotta-horizon-01.jpg",
-      "terracotta-horizon/wallpapers/terracotta-horizon-02.jpg",
-      "terracotta-horizon/wallpapers/terracotta-horizon-03.jpg",
-      "terracotta-horizon/wallpapers/terracotta-horizon-04.jpg"
+      "opal-flow/wallpapers/opal-flow-01.png",
+      "opal-flow/wallpapers/opal-flow-02.png",
+      "opal-flow/wallpapers/opal-flow-03.png",
+      "opal-flow/wallpapers/opal-flow-04.png"
     ],
-    "preview": "terracotta-horizon/previews/terracotta-horizon-contact-sheet.jpg",
+    "preview": "opal-flow/previews/opal-flow-contact-sheet.jpg",
     "dimensions": {
-      "width": 3840,
-      "height": 2160
+      "width": 1672,
+      "height": 941
     },
     "files": [
       {
-        "path": "terracotta-horizon/wallpapers/terracotta-horizon-01.jpg",
-        "sha256": "4a5f7ac99686a3995c2138e5301b8e206a6cd10d98467da6fff8bccea49c73b7",
-        "bytes": 906299
+        "path": "opal-flow/wallpapers/opal-flow-01.png",
+        "sha256": "16720a48ccd10bb1312aa02e1f9c03d6af053011b47f3a859a4a80fa85795f72",
+        "bytes": 1897985,
+        "dimensions": [
+          1672,
+          941
+        ]
       },
       {
-        "path": "terracotta-horizon/wallpapers/terracotta-horizon-02.jpg",
-        "sha256": "d395c2ae5b6a59d739f1df6ca990144d83ea74b6fd17f837a6ff87517855e717",
-        "bytes": 881881
+        "path": "opal-flow/wallpapers/opal-flow-02.png",
+        "sha256": "faf7e13a0894e667ee475ae24800d63ac69a70f15f3c3e7d586eeb787e07cca7",
+        "bytes": 1991953,
+        "dimensions": [
+          1672,
+          941
+        ]
       },
       {
-        "path": "terracotta-horizon/wallpapers/terracotta-horizon-03.jpg",
-        "sha256": "1da27a77526ed9886ff55dd2b57aed5607cbbb02a37fb693d8d28c846e281ea5",
-        "bytes": 961636
+        "path": "opal-flow/wallpapers/opal-flow-03.png",
+        "sha256": "ffa8fc069420226dd5e5692381146960cdccc2f4d4b06452164c1dc0ae25b790",
+        "bytes": 1851436,
+        "dimensions": [
+          1672,
+          941
+        ]
       },
       {
-        "path": "terracotta-horizon/wallpapers/terracotta-horizon-04.jpg",
-        "sha256": "a7c569a6297f48f3b5275d93906bc9b985136b6e68b5478900268d6b02541a3e",
-        "bytes": 973452
+        "path": "opal-flow/wallpapers/opal-flow-04.png",
+        "sha256": "f567c606299e6fbef56ed60ed767a4f36f3437aa5df2c1bda951dcb88ef6ffbd",
+        "bytes": 2126601,
+        "dimensions": [
+          1672,
+          941
+        ]
       }
     ],
-    "preview_sha256": "97e355b2f8c27de807b96bc354c7a6f9bfbda4471a8c4e2c1a0a395db4b44e75",
-    "source": "tools/art.py",
-    "artwork": "Original procedural illustration; no external assets.",
-    "format": "JPEG, 3840x2160, sRGB"
+    "artwork": "AI-generated with built-in imagegen; art direction and selection by Phuc Apps.",
+    "prompt_source": "design-v2.json",
+    "format": "PNG, native output resolution",
+    "version": "2.0.0"
   },
   {
-    "name": "Jade Bamboo Mist",
-    "slug": "jade-bamboo-mist",
-    "accent": "#b5d99c",
-    "palette": [
-      "#0c211e",
-      "#122e29",
-      "#294b3a",
-      "#6d9274",
-      "#b5d99c"
-    ],
-    "description": "Layered jade mountain mist with original bamboo and quiet water scenes.",
+    "name": "Sakura Reverie",
+    "slug": "sakura-reverie",
+    "accent": "#E99AAE",
+    "description": "Original painterly anime-inspired spring landscapes and luminous skies.",
     "wallpapers": [
-      "jade-bamboo-mist/wallpapers/jade-bamboo-mist-01.jpg",
-      "jade-bamboo-mist/wallpapers/jade-bamboo-mist-02.jpg",
-      "jade-bamboo-mist/wallpapers/jade-bamboo-mist-03.jpg",
-      "jade-bamboo-mist/wallpapers/jade-bamboo-mist-04.jpg"
+      "sakura-reverie/wallpapers/sakura-reverie-01.png",
+      "sakura-reverie/wallpapers/sakura-reverie-02.png",
+      "sakura-reverie/wallpapers/sakura-reverie-03.png",
+      "sakura-reverie/wallpapers/sakura-reverie-04.png"
     ],
-    "preview": "jade-bamboo-mist/previews/jade-bamboo-mist-contact-sheet.jpg",
+    "preview": "sakura-reverie/previews/sakura-reverie-contact-sheet.jpg",
     "dimensions": {
-      "width": 3840,
-      "height": 2160
+      "width": 1672,
+      "height": 941
     },
     "files": [
       {
-        "path": "jade-bamboo-mist/wallpapers/jade-bamboo-mist-01.jpg",
-        "sha256": "c0c9d0a09fd45fdb5a55bf05c26c6b4391742ca8953ead0df184875f37bb3293",
-        "bytes": 1121554
+        "path": "sakura-reverie/wallpapers/sakura-reverie-01.png",
+        "sha256": "f9879c2a628b2834403dc5cb39c60c2c8d6e84b9773121392c2ce57df3ee66e4",
+        "bytes": 2898758,
+        "dimensions": [
+          1672,
+          941
+        ]
       },
       {
-        "path": "jade-bamboo-mist/wallpapers/jade-bamboo-mist-02.jpg",
-        "sha256": "567ba83496cc8a097de8bea34bddff865b379fd7e91f006b36b1c77978556f56",
-        "bytes": 1086516
+        "path": "sakura-reverie/wallpapers/sakura-reverie-02.png",
+        "sha256": "0e0d3eec6c7ec455ee13152b0d5d1cbe88732b7f89e4370028db318d725cb31e",
+        "bytes": 3043210,
+        "dimensions": [
+          1672,
+          941
+        ]
       },
       {
-        "path": "jade-bamboo-mist/wallpapers/jade-bamboo-mist-03.jpg",
-        "sha256": "9947b541635157cad3bce0fd6afa0a405ce7f0d0b7e3a29f07a435c8401638c1",
-        "bytes": 1143627
+        "path": "sakura-reverie/wallpapers/sakura-reverie-03.png",
+        "sha256": "53e0d095a5cb871ebca02736cd79f08cbe66f64803f4931633270cab5528a410",
+        "bytes": 2491616,
+        "dimensions": [
+          1672,
+          941
+        ]
       },
       {
-        "path": "jade-bamboo-mist/wallpapers/jade-bamboo-mist-04.jpg",
-        "sha256": "7a040e20df7858baeea0a221ece68351a8816f6ef079e368dffabab7063b5c99",
-        "bytes": 1115592
+        "path": "sakura-reverie/wallpapers/sakura-reverie-04.png",
+        "sha256": "e666215c7a20d1008f513bf04435789612e6b2d1e8f6db5eb5e5b073f8a3a13f",
+        "bytes": 2685978,
+        "dimensions": [
+          1672,
+          941
+        ]
       }
     ],
-    "preview_sha256": "365bc1882a437b83007e88902f30552303c78959825494df0ceb8837bcc5e630",
-    "source": "tools/art.py",
-    "artwork": "Original procedural illustration; no external assets.",
-    "format": "JPEG, 3840x2160, sRGB"
+    "artwork": "AI-generated with built-in imagegen; art direction and selection by Phuc Apps.",
+    "prompt_source": "design-v2.json",
+    "format": "PNG, native output resolution",
+    "version": "2.0.0"
   }
 ]

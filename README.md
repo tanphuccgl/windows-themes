@@ -1,61 +1,77 @@
-# Phuc Apps — Original Windows Themes
+# Phuc Apps — Windows Themes
 
-Five original Windows theme collections, each with four 3840 × 2160 wallpapers and a coordinated accent color. The artwork is made from deterministic, original procedural illustrations; no third-party photographs, logos, or borrowed theme assets are included.
+Five new AI-assisted Windows wallpaper collections, replacing the previous procedural designs. Each collection has four distinct images and matching Windows accent colors.
 
-These are native CAB-based `.themepack` downloads. Each package contains one Windows `.theme` configuration and four local JPEG images. There are no executables, scripts, remote downloads, permissions, accounts, analytics, paid unlocks, or trials.
+**These are creator-distributed theme packs, not certified Microsoft Store listings.** Microsoft contributor onboarding is separate.
 
-## Collections
+Artwork generated with the built-in imagegen tool. Images retain their native output resolution, recorded below; they are not advertised as native 4K. No upscaling, third-party stock photos, franchise characters, logos or code in the packs.
 
-### Saigon Rainlight
+## Aurora Fjords
 
-Teal night-city studies: river skyline, elevated bridge, rain-lit street, and cable bridge.
+Cinematic northern landscapes, luminous auroras and still fjords.
 
-![Four Saigon Rainlight wallpapers](saigon-rainlight/previews/saigon-rainlight-contact-sheet.jpg)
+![Aurora Fjords](aurora-fjords/wallpapers/aurora-fjords-01.png)
 
-[Download Saigon Rainlight](https://github.com/tanphuccgl/windows-themes/releases/download/v1.0.0/saigon-rainlight-1.0.0.themepack)
+[Download Windows theme](https://github.com/tanphuccgl/windows-themes/releases/download/v2.0.0/aurora-fjords-2.0.0.themepack)
 
-### Lotus Paper Garden
+[Scene 1](aurora-fjords/wallpapers/aurora-fjords-01.png) | [Scene 2](aurora-fjords/wallpapers/aurora-fjords-02.png) | [Scene 3](aurora-fjords/wallpapers/aurora-fjords-03.png) | [Scene 4](aurora-fjords/wallpapers/aurora-fjords-04.png)
 
-Ivory paper and sage botanical linework, with four distinct lotus compositions.
+Native image dimensions: 1672×941, 1672×941, 1672×941, 1672×941.
 
-![Four Lotus Paper Garden wallpapers](lotus-paper-garden/previews/lotus-paper-garden-contact-sheet.jpg)
+## Neon Afterglow
 
-[Download Lotus Paper Garden](https://github.com/tanphuccgl/windows-themes/releases/download/v1.0.0/lotus-paper-garden-1.0.0.themepack)
+Cinematic rain-soaked city nights with neon reflections and atmospheric depth.
 
-### Indigo Orbit Lines
+![Neon Afterglow](neon-afterglow/wallpapers/neon-afterglow-01.png)
 
-Indigo orbital studies, subtle stars, planetary rings, and geometric constellations.
+[Download Windows theme](https://github.com/tanphuccgl/windows-themes/releases/download/v2.0.0/neon-afterglow-2.0.0.themepack)
 
-![Four Indigo Orbit Lines wallpapers](indigo-orbit-lines/previews/indigo-orbit-lines-contact-sheet.jpg)
+[Scene 1](neon-afterglow/wallpapers/neon-afterglow-01.png) | [Scene 2](neon-afterglow/wallpapers/neon-afterglow-02.png) | [Scene 3](neon-afterglow/wallpapers/neon-afterglow-03.png) | [Scene 4](neon-afterglow/wallpapers/neon-afterglow-04.png)
 
-[Download Indigo Orbit Lines](https://github.com/tanphuccgl/windows-themes/releases/download/v1.0.0/indigo-orbit-lines-1.0.0.themepack)
+Native image dimensions: 1672×941, 1672×941, 1672×941, 1672×941.
 
-### Terracotta Horizon
+## Jade Sanctuary
 
-Warm layered dunes, a desert arch, flowing sand, and mesa silhouettes.
+Immersive emerald forests, waterfalls and tranquil fantasy sanctuaries.
 
-![Four Terracotta Horizon wallpapers](terracotta-horizon/previews/terracotta-horizon-contact-sheet.jpg)
+![Jade Sanctuary](jade-sanctuary/wallpapers/jade-sanctuary-01.png)
 
-[Download Terracotta Horizon](https://github.com/tanphuccgl/windows-themes/releases/download/v1.0.0/terracotta-horizon-1.0.0.themepack)
+[Download Windows theme](https://github.com/tanphuccgl/windows-themes/releases/download/v2.0.0/jade-sanctuary-2.0.0.themepack)
 
-### Jade Bamboo Mist
+[Scene 1](jade-sanctuary/wallpapers/jade-sanctuary-01.png) | [Scene 2](jade-sanctuary/wallpapers/jade-sanctuary-02.png) | [Scene 3](jade-sanctuary/wallpapers/jade-sanctuary-03.png) | [Scene 4](jade-sanctuary/wallpapers/jade-sanctuary-04.png)
 
-Forest-green bamboo, layered mountain mist, moonlit stems, and a quiet valley.
+Native image dimensions: 1672×941, 1672×941, 1672×941, 1672×941.
 
-![Four Jade Bamboo Mist wallpapers](jade-bamboo-mist/previews/jade-bamboo-mist-contact-sheet.jpg)
+## Opal Flow
 
-[Download Jade Bamboo Mist](https://github.com/tanphuccgl/windows-themes/releases/download/v1.0.0/jade-bamboo-mist-1.0.0.themepack)
+Sculptural iridescent glass and fluid silk against refined dark backgrounds.
 
-## Install and switch
+![Opal Flow](opal-flow/wallpapers/opal-flow-01.png)
 
-Download a `.themepack` and open it on Windows to import and apply the theme. Windows Settings → Personalization → Themes lets you switch to another theme or restore your previous one. Pictures use Fill positioning, so their edges may be cropped on displays with a different aspect ratio. Slideshow interval is 30 minutes. Windows controls activation, personalization restrictions, and supported display behavior.
+[Download Windows theme](https://github.com/tanphuccgl/windows-themes/releases/download/v2.0.0/opal-flow-2.0.0.themepack)
+
+[Scene 1](opal-flow/wallpapers/opal-flow-01.png) | [Scene 2](opal-flow/wallpapers/opal-flow-02.png) | [Scene 3](opal-flow/wallpapers/opal-flow-03.png) | [Scene 4](opal-flow/wallpapers/opal-flow-04.png)
+
+Native image dimensions: 1672×941, 1672×941, 1672×941, 1672×941.
+
+## Sakura Reverie
+
+Original painterly anime-inspired spring landscapes and luminous skies.
+
+![Sakura Reverie](sakura-reverie/wallpapers/sakura-reverie-01.png)
+
+[Download Windows theme](https://github.com/tanphuccgl/windows-themes/releases/download/v2.0.0/sakura-reverie-2.0.0.themepack)
+
+[Scene 1](sakura-reverie/wallpapers/sakura-reverie-01.png) | [Scene 2](sakura-reverie/wallpapers/sakura-reverie-02.png) | [Scene 3](sakura-reverie/wallpapers/sakura-reverie-03.png) | [Scene 4](sakura-reverie/wallpapers/sakura-reverie-04.png)
+
+Native image dimensions: 1672×941, 1672×941, 1672×941, 1672×941.
+
+## Installation
+
+Download a `.themepack` and open it on Windows. It contains only four PNG wallpapers and a native `.theme` configuration. The slideshow changes every 30 minutes.
 
 ## Build and provenance
 
-`catalog.json` lists the twenty original wallpaper files, their dimensions and SHA-256 hashes. `tools/art.py` regenerates the illustrations. `tools/package_themes.py` writes the actual Windows CAB container and validates all extracted image bytes. Install the pinned dependencies in `requirements.txt` in a local Python virtual environment before running these tools. Package checksums are in `checksums.sha256`.
+`design-v2.json` contains all 20 final prompts and research sources. `catalog.json` records original image sizes and SHA-256 checksums. `tools/package_themes.py` creates genuine CAB-based `.themepack` files and verifies their contents with both cabarchive and libarchive.
 
-## Distribution status
-
-This repository is the creator's portfolio and direct-download collection. It is not a Microsoft Store listing or a claim of Microsoft certification or endorsement. The Microsoft Store Theme Contributor Interest program has a separate selection process. The creator also publishes the corresponding five approved static Firefox themes as Phuc Apps.
-
-Copyright 2026 Phuc Apps. See [LICENSE](LICENSE) for personal-use permission and artwork rights.
+The earlier five collections and their release were retired at the creator’s request. No native Windows installation test is claimed for this new edition.

@@ -1,0 +1,164 @@
+{
+  "themes": [
+    {
+      "slug": "aurora-fjords",
+      "name": "Aurora Fjords",
+      "accent": "#72DCCB",
+      "style": "photorealistic-natural",
+      "desc": "Cinematic northern landscapes, luminous auroras and still fjords."
+    },
+    {
+      "slug": "neon-afterglow",
+      "name": "Neon Afterglow",
+      "accent": "#E678C8",
+      "style": "stylized-concept",
+      "desc": "Cinematic rain-soaked city nights with neon reflections and atmospheric depth."
+    },
+    {
+      "slug": "jade-sanctuary",
+      "name": "Jade Sanctuary",
+      "accent": "#57BB9E",
+      "style": "stylized-concept",
+      "desc": "Immersive emerald forests, waterfalls and tranquil fantasy sanctuaries."
+    },
+    {
+      "slug": "opal-flow",
+      "name": "Opal Flow",
+      "accent": "#9AA5F4",
+      "style": "stylized-concept",
+      "desc": "Sculptural iridescent glass and fluid silk against refined dark backgrounds."
+    },
+    {
+      "slug": "sakura-reverie",
+      "name": "Sakura Reverie",
+      "accent": "#E99AAE",
+      "style": "stylized-concept",
+      "desc": "Original painterly anime-inspired spring landscapes and luminous skies."
+    }
+  ],
+  "jobs": [
+    {
+      "slug": "aurora-fjords",
+      "index": 1,
+      "prompt": "Use case: photorealistic-natural\nAsset type: premium Windows desktop wallpaper, a single full-bleed wide landscape image, 16:9, requested 3840x2160. Composition: confident cinematic art direction with a memorable focal scene primarily center-right and calmer darker or softly graduated left quarter for desktop icons. Outstanding material detail, atmospheric depth, carefully controlled color, sophisticated lighting; visually striking at both thumbnail and full screen. No collage, no panels, no mockup, no desktop UI, no borders, no captions, no lettering, no signature, no watermark, no logos. Do not imitate any existing wallpaper or brand design.\nScene: An immense emerald and turquoise aurora ribbon over a midnight Norwegian fjord, majestic jagged snow peaks to the right and their pristine reflection, low fine mist across the black water; sweeping elegant aurora with a subtle violet rim."
+    },
+    {
+      "slug": "aurora-fjords",
+      "index": 2,
+      "prompt": "Use case: photorealistic-natural\nAsset type: premium Windows desktop wallpaper, a single full-bleed wide landscape image, 16:9, requested 3840x2160. Composition: confident cinematic art direction with a memorable focal scene primarily center-right and calmer darker or softly graduated left quarter for desktop icons. Outstanding material detail, atmospheric depth, carefully controlled color, sophisticated lighting; visually striking at both thumbnail and full screen. No collage, no panels, no mockup, no desktop UI, no borders, no captions, no lettering, no signature, no watermark, no logos. Do not imitate any existing wallpaper or brand design.\nScene: A solitary red Nordic cabin small on a right-hand rocky shoreline, window glow, snow mountains across a vast sapphire fjord, purple-green aurora drapes above, starlight, intimate cinematic quiet."
+    },
+    {
+      "slug": "aurora-fjords",
+      "index": 3,
+      "prompt": "Use case: photorealistic-natural\nAsset type: premium Windows desktop wallpaper, a single full-bleed wide landscape image, 16:9, requested 3840x2160. Composition: confident cinematic art direction with a memorable focal scene primarily center-right and calmer darker or softly graduated left quarter for desktop icons. Outstanding material detail, atmospheric depth, carefully controlled color, sophisticated lighting; visually striking at both thumbnail and full screen. No collage, no panels, no mockup, no desktop UI, no borders, no captions, no lettering, no signature, no watermark, no logos. Do not imitate any existing wallpaper or brand design.\nScene: An Icelandic black-sand coast with ice fragments in the lower right and distant sculptural sea cliffs, vivid teal aurora reflected in wet sand, dark sky with restrained stars."
+    },
+    {
+      "slug": "aurora-fjords",
+      "index": 4,
+      "prompt": "Use case: photorealistic-natural\nAsset type: premium Windows desktop wallpaper, a single full-bleed wide landscape image, 16:9, requested 3840x2160. Composition: confident cinematic art direction with a memorable focal scene primarily center-right and calmer darker or softly graduated left quarter for desktop icons. Outstanding material detail, atmospheric depth, carefully controlled color, sophisticated lighting; visually striking at both thumbnail and full screen. No collage, no panels, no mockup, no desktop UI, no borders, no captions, no lettering, no signature, no watermark, no logos. Do not imitate any existing wallpaper or brand design.\nScene: A winding frozen alpine river leading toward a far snow mountain, twilight electric blue snow and warm peach horizon, a subtle emerald aurora canopy above, tiny pine forest in the distance."
+    },
+    {
+      "slug": "neon-afterglow",
+      "index": 1,
+      "prompt": "Use case: stylized-concept\nAsset type: premium Windows desktop wallpaper, a single full-bleed wide landscape image, 16:9, requested 3840x2160. Composition: confident cinematic art direction with a memorable focal scene primarily center-right and calmer darker or softly graduated left quarter for desktop icons. Outstanding material detail, atmospheric depth, carefully controlled color, sophisticated lighting; visually striking at both thumbnail and full screen. No collage, no panels, no mockup, no desktop UI, no borders, no captions, no lettering, no signature, no watermark, no logos. Do not imitate any existing wallpaper or brand design.\nScene: An original futuristic Asian city at rainy blue hour viewed across a quiet rooftop garden, immense detailed skyline on the right, magenta and teal lights reflected in water, cinematic clouds and volumetric mist, no people."
+    },
+    {
+      "slug": "neon-afterglow",
+      "index": 2,
+      "prompt": "Use case: stylized-concept\nAsset type: premium Windows desktop wallpaper, a single full-bleed wide landscape image, 16:9, requested 3840x2160. Composition: confident cinematic art direction with a memorable focal scene primarily center-right and calmer darker or softly graduated left quarter for desktop icons. Outstanding material detail, atmospheric depth, carefully controlled color, sophisticated lighting; visually striking at both thumbnail and full screen. No collage, no panels, no mockup, no desktop UI, no borders, no captions, no lettering, no signature, no watermark, no logos. Do not imitate any existing wallpaper or brand design.\nScene: A narrow rain-soaked futuristic city canal with low Japanese-inspired architecture and glowing warm lanterns, distant cyan towers, extraordinary wet stone and water reflections, quiet night, no people."
+    },
+    {
+      "slug": "neon-afterglow",
+      "index": 3,
+      "prompt": "Use case: stylized-concept\nAsset type: premium Windows desktop wallpaper, a single full-bleed wide landscape image, 16:9, requested 3840x2160. Composition: confident cinematic art direction with a memorable focal scene primarily center-right and calmer darker or softly graduated left quarter for desktop icons. Outstanding material detail, atmospheric depth, carefully controlled color, sophisticated lighting; visually striking at both thumbnail and full screen. No collage, no panels, no mockup, no desktop UI, no borders, no captions, no lettering, no signature, no watermark, no logos. Do not imitate any existing wallpaper or brand design.\nScene: An elegant elevated curving monorail track sweeping toward a futuristic skyline, vibrant sunset coral horizon fading into deep violet, fine architectural light trails, night clouds, no trains in foreground."
+    },
+    {
+      "slug": "neon-afterglow",
+      "index": 4,
+      "prompt": "Use case: stylized-concept\nAsset type: premium Windows desktop wallpaper, a single full-bleed wide landscape image, 16:9, requested 3840x2160. Composition: confident cinematic art direction with a memorable focal scene primarily center-right and calmer darker or softly graduated left quarter for desktop icons. Outstanding material detail, atmospheric depth, carefully controlled color, sophisticated lighting; visually striking at both thumbnail and full screen. No collage, no panels, no mockup, no desktop UI, no borders, no captions, no lettering, no signature, no watermark, no logos. Do not imitate any existing wallpaper or brand design.\nScene: A quiet glass-walled penthouse observation terrace overlooking a vast neon city through rain-speckled windows, tasteful tiny plants and a single sculptural chair at far right, lush cinematic violet/cyan reflections, no people."
+    },
+    {
+      "slug": "jade-sanctuary",
+      "index": 1,
+      "prompt": "Use case: stylized-concept\nAsset type: premium Windows desktop wallpaper, a single full-bleed wide landscape image, 16:9, requested 3840x2160. Composition: confident cinematic art direction with a memorable focal scene primarily center-right and calmer darker or softly graduated left quarter for desktop icons. Outstanding material detail, atmospheric depth, carefully controlled color, sophisticated lighting; visually striking at both thumbnail and full screen. No collage, no panels, no mockup, no desktop UI, no borders, no captions, no lettering, no signature, no watermark, no logos. Do not imitate any existing wallpaper or brand design.\nScene: An ancient monumental moss-covered natural stone arch over a tranquil emerald forest pool, a small waterfall lit by a shaft of morning sunlight, lush ferns and luminous soft mist, remarkable botanical detail, magical but believable landscape."
+    },
+    {
+      "slug": "jade-sanctuary",
+      "index": 2,
+      "prompt": "Use case: stylized-concept\nAsset type: premium Windows desktop wallpaper, a single full-bleed wide landscape image, 16:9, requested 3840x2160. Composition: confident cinematic art direction with a memorable focal scene primarily center-right and calmer darker or softly graduated left quarter for desktop icons. Outstanding material detail, atmospheric depth, carefully controlled color, sophisticated lighting; visually striking at both thumbnail and full screen. No collage, no panels, no mockup, no desktop UI, no borders, no captions, no lettering, no signature, no watermark, no logos. Do not imitate any existing wallpaper or brand design.\nScene: A secluded glassy jade lake in a vast mountain valley with tall layered karst cliffs to the right, low morning mist, a tiny wooden pavilion in the distance, shafts of warm sunlight through lush canopy."
+    },
+    {
+      "slug": "jade-sanctuary",
+      "index": 3,
+      "prompt": "Use case: stylized-concept\nAsset type: premium Windows desktop wallpaper, a single full-bleed wide landscape image, 16:9, requested 3840x2160. Composition: confident cinematic art direction with a memorable focal scene primarily center-right and calmer darker or softly graduated left quarter for desktop icons. Outstanding material detail, atmospheric depth, carefully controlled color, sophisticated lighting; visually striking at both thumbnail and full screen. No collage, no panels, no mockup, no desktop UI, no borders, no captions, no lettering, no signature, no watermark, no logos. Do not imitate any existing wallpaper or brand design.\nScene: A tranquil bamboo forest footpath at dawn, a narrow stream with stepping stones on the right, exquisite moist bamboo leaves, a little amber sunlight filtering through mist, rich jade and deep emerald tones."
+    },
+    {
+      "slug": "jade-sanctuary",
+      "index": 4,
+      "prompt": "Use case: stylized-concept\nAsset type: premium Windows desktop wallpaper, a single full-bleed wide landscape image, 16:9, requested 3840x2160. Composition: confident cinematic art direction with a memorable focal scene primarily center-right and calmer darker or softly graduated left quarter for desktop icons. Outstanding material detail, atmospheric depth, carefully controlled color, sophisticated lighting; visually striking at both thumbnail and full screen. No collage, no panels, no mockup, no desktop UI, no borders, no captions, no lettering, no signature, no watermark, no logos. Do not imitate any existing wallpaper or brand design.\nScene: An ancient rainforest waterfall descending from high sheer cliffs into a turquoise pool, large lush tree in the right foreground, layered vapor and golden sunset light, a tiny sense of huge peaceful scale."
+    },
+    {
+      "slug": "opal-flow",
+      "index": 1,
+      "prompt": "Use case: stylized-concept\nAsset type: premium Windows desktop wallpaper, a single full-bleed wide landscape image, 16:9, requested 3840x2160. Composition: confident cinematic art direction with a memorable focal scene primarily center-right and calmer darker or softly graduated left quarter for desktop icons. Outstanding material detail, atmospheric depth, carefully controlled color, sophisticated lighting; visually striking at both thumbnail and full screen. No collage, no panels, no mockup, no desktop UI, no borders, no captions, no lettering, no signature, no watermark, no logos. Do not imitate any existing wallpaper or brand design.\nScene: An original sculptural flowing ribbon of translucent opaline glass suspended in an ink-navy void, graceful asymmetrical loops gathered toward the right, exquisite refractive cyan lilac peach edge light, tactile frosted and glossy surfaces, museum-quality abstract product render."
+    },
+    {
+      "slug": "opal-flow",
+      "index": 2,
+      "prompt": "Use case: stylized-concept\nAsset type: premium Windows desktop wallpaper, a single full-bleed wide landscape image, 16:9, requested 3840x2160. Composition: confident cinematic art direction with a memorable focal scene primarily center-right and calmer darker or softly graduated left quarter for desktop icons. Outstanding material detail, atmospheric depth, carefully controlled color, sophisticated lighting; visually striking at both thumbnail and full screen. No collage, no panels, no mockup, no desktop UI, no borders, no captions, no lettering, no signature, no watermark, no logos. Do not imitate any existing wallpaper or brand design.\nScene: An original enormous folded liquid-silk sculpture in pearl ivory and warm champagne, one elegant curling continuous wave toward the right, fine woven satin texture, pale warm-gray spacious background, exquisite soft shadow and grazing morning light."
+    },
+    {
+      "slug": "opal-flow",
+      "index": 3,
+      "prompt": "Use case: stylized-concept\nAsset type: premium Windows desktop wallpaper, a single full-bleed wide landscape image, 16:9, requested 3840x2160. Composition: confident cinematic art direction with a memorable focal scene primarily center-right and calmer darker or softly graduated left quarter for desktop icons. Outstanding material detail, atmospheric depth, carefully controlled color, sophisticated lighting; visually striking at both thumbnail and full screen. No collage, no panels, no mockup, no desktop UI, no borders, no captions, no lettering, no signature, no watermark, no logos. Do not imitate any existing wallpaper or brand design.\nScene: Three organically intertwined sculptural arcs of smoked glass with emerald and electric blue iridescence, right-weighted composition, elegant subtle caustics over a midnight-black ground, premium abstract 3D render."
+    },
+    {
+      "slug": "opal-flow",
+      "index": 4,
+      "prompt": "Use case: stylized-concept\nAsset type: premium Windows desktop wallpaper, a single full-bleed wide landscape image, 16:9, requested 3840x2160. Composition: confident cinematic art direction with a memorable focal scene primarily center-right and calmer darker or softly graduated left quarter for desktop icons. Outstanding material detail, atmospheric depth, carefully controlled color, sophisticated lighting; visually striking at both thumbnail and full screen. No collage, no panels, no mockup, no desktop UI, no borders, no captions, no lettering, no signature, no watermark, no logos. Do not imitate any existing wallpaper or brand design.\nScene: An original floating folded metallic fabric sculpture like a flowing petal, spectral violet rose and copper reflections, atmospheric dark plum background, beautiful refined edge highlights and soft deep shadows, asymmetrical elegant geometry."
+    },
+    {
+      "slug": "sakura-reverie",
+      "index": 1,
+      "prompt": "Use case: stylized-concept\nAsset type: premium Windows desktop wallpaper, a single full-bleed wide landscape image, 16:9, requested 3840x2160. Composition: confident cinematic art direction with a memorable focal scene primarily center-right and calmer darker or softly graduated left quarter for desktop icons. Outstanding material detail, atmospheric depth, carefully controlled color, sophisticated lighting; visually striking at both thumbnail and full screen. No collage, no panels, no mockup, no desktop UI, no borders, no captions, no lettering, no signature, no watermark, no logos. Do not imitate any existing wallpaper or brand design.\nScene: An original hand-painted anime-inspired landscape of a hillside Japanese-inspired village at sunset, a beautifully gnarled blooming cherry tree on the right, distant blue mountain layers and luminous immense peach clouds, a few delicate petals on the wind, no people, no recognizable franchise."
+    },
+    {
+      "slug": "sakura-reverie",
+      "index": 2,
+      "prompt": "Use case: stylized-concept\nAsset type: premium Windows desktop wallpaper, a single full-bleed wide landscape image, 16:9, requested 3840x2160. Composition: confident cinematic art direction with a memorable focal scene primarily center-right and calmer darker or softly graduated left quarter for desktop icons. Outstanding material detail, atmospheric depth, carefully controlled color, sophisticated lighting; visually striking at both thumbnail and full screen. No collage, no panels, no mockup, no desktop UI, no borders, no captions, no lettering, no signature, no watermark, no logos. Do not imitate any existing wallpaper or brand design.\nScene: An original hand-painted anime-inspired coastal railway stop above a turquoise sea, blooming cherry tree shading the right edge, tiny pastel houses below, immense billowing clouds with warm spring sunlight, atmospheric perspective, no people."
+    },
+    {
+      "slug": "sakura-reverie",
+      "index": 3,
+      "prompt": "Use case: stylized-concept\nAsset type: premium Windows desktop wallpaper, a single full-bleed wide landscape image, 16:9, requested 3840x2160. Composition: confident cinematic art direction with a memorable focal scene primarily center-right and calmer darker or softly graduated left quarter for desktop icons. Outstanding material detail, atmospheric depth, carefully controlled color, sophisticated lighting; visually striking at both thumbnail and full screen. No collage, no panels, no mockup, no desktop UI, no borders, no captions, no lettering, no signature, no watermark, no logos. Do not imitate any existing wallpaper or brand design.\nScene: An original hand-painted anime-inspired mountain lake at early blue hour with delicate pink cherry blossom branches on the right, a tiny warmly lit lakeside shrine across the water, broad soft violet sky and first stars reflected in water, no people."
+    },
+    {
+      "slug": "sakura-reverie",
+      "index": 4,
+      "prompt": "Use case: stylized-concept\nAsset type: premium Windows desktop wallpaper, a single full-bleed wide landscape image, 16:9, requested 3840x2160. Composition: confident cinematic art direction with a memorable focal scene primarily center-right and calmer darker or softly graduated left quarter for desktop icons. Outstanding material detail, atmospheric depth, carefully controlled color, sophisticated lighting; visually striking at both thumbnail and full screen. No collage, no panels, no mockup, no desktop UI, no borders, no captions, no lettering, no signature, no watermark, no logos. Do not imitate any existing wallpaper or brand design.\nScene: An original hand-painted anime-inspired spring hillside under a vast luminous cerulean sky and sculptural white clouds, meandering path to a small rural house on the right, pink cherry blossoms and deep blue distant hills, late-afternoon warmth, no people."
+    }
+  ],
+  "source": "Built-in image_gen",
+  "requested_resolution": [
+    3840,
+    2160
+  ],
+  "research": [
+    {
+      "url": "https://blogs.windows.com/windowsexperience/2025/12/11/your-pc-your-personality-new-themes-in-store-for-you/",
+      "finding": "Editorial featured themes include nature, national parks, dreamscapes, abstract flow and neon. This is not sales ranking."
+    },
+    {
+      "url": "https://steamcommunity.com/workshop/browse?appid=431960",
+      "finding": "Weekly popular snapshot contains many anime-style entries. Different audience; not evidence of paid static-theme demand."
+    }
+  ],
+  "refinements": [
+    {
+      "slug": "sakura-reverie",
+      "index": 4,
+      "mode": "built-in imagegen edit",
+      "prompt": "Remove only tiny accidental pseudo-signature at bottom-left, fill with surrounding meadow grass; preserve composition, colors, lighting and all other details. No text or watermark."
+    }
+  ]
+}
